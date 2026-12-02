@@ -3,6 +3,7 @@
 **An executive management-consulting case study (Minto Pyramid Principle) on scaling a specialized Italian Engineering & Digital/AI Consulting Business Unit across the Naples–Milan corridor from 15 to 45 consultants (€1.79M → €6.44M revenue) while expanding gross margin from 28.1% to 37.6%.**
 
 📄 **Read Full Case Study (GitHub Markdown):** [`CASE_STUDY_Executive_Report.md`](./CASE_STUDY_Executive_Report.md)  
+🚀 **Launch Interactive BU P&L Simulator:** [Live Web App](https://euroconsult-bu-simulator.vercel.app) | [Simulator Code](https://github.com/amircodes-hi/euroconsult-bu-simulator)
 📥 **Download Boardroom PDF Version:** [`EuroConsult_Growth_Pack_Case_Study.pdf`](./EuroConsult_Growth_Pack_Case_Study.pdf)
 
 ---
